@@ -1,0 +1,9 @@
+.env
+streamlit.log
+__pycache__/
+*.pyc
+.venv/
+venv/
+faiss_index/
+*.pdf
+!sample/*.pdf
